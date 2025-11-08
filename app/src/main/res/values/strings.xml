@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coffee Shop</string>
+    <string name="welcome_title">Fall in Love with Coffee in Blissful Delight!</string>
+    <string name="welcome_subtitle">Welcome to our cozy coffee corner, where every cup is a delightful for you.</string>
+    <string name="get_started">Get Started</string>
+    <string name="detail_title">Detail</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="description">Description</string>
+    <string name="size">Size</string>
+    <string name="read_more">Read More</string>
+</resources>
+

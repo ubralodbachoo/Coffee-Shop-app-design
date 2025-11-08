@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color coffee_brown
+color dark_background
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+string app_name
+string buy_now
+string description
+string detail_title
+string get_started
+string read_more
+string size
+string welcome_subtitle
+string welcome_title
+style Theme.CoffeeShop

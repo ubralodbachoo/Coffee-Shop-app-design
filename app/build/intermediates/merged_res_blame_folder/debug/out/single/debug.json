@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.coffeeshop.app-merged_res-53:/drawable_ic_launcher.xml.flat",
+        "source": "com.coffeeshop.app-main-55:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-merged_res-53:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-main-55:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-merged_res-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-main-55:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-merged_res-53:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\PC\\.gradle\\daemon\\8.2\\com.coffeeshop.app-main-55:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.coffeeshop.app-merged_res-53:/drawable-v26_ic_launcher.xml.flat",
+        "source": "com.coffeeshop.app-main-55:/drawable-v26/ic_launcher.xml"
+    }
+]

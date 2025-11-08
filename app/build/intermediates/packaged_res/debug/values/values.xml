@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="coffee_brown">#C67C4E</color>
+    <color name="dark_background">#1A1A1A</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Coffee Shop</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="description">Description</string>
+    <string name="detail_title">Detail</string>
+    <string name="get_started">Get Started</string>
+    <string name="read_more">Read More</string>
+    <string name="size">Size</string>
+    <string name="welcome_subtitle">Welcome to our cozy coffee corner, where every cup is a delightful for you.</string>
+    <string name="welcome_title">Fall in Love with Coffee in Blissful Delight!</string>
+    <style name="Theme.CoffeeShop" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+</resources>
